@@ -1,0 +1,15 @@
+/* Responsive Auth CSS */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #ff6e7f 0%, #bfe9ff 100%);
+  min-height: 100vh;
+  margin: 0;
+}
+.auth-container { max-width: 400px; margin: 40px auto; background: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+h2 { text-align: center; margin-bottom: 1.5rem; }
+form { display: flex; flex-direction: column; gap: 1rem; }
+input[type="text"], input[type="email"], input[type="password"] { padding: 0.75rem; border: 1px solid #ccc; border-radius: 4px; }
+button { padding: 0.75rem; background: #007bff; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+button:hover { background: #0056b3; }
+.switch-link { text-align: center; margin-top: 1rem; color: #007bff; cursor: pointer; }
+@media (max-width: 500px) { .auth-container { padding: 1rem; } }

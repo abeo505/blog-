@@ -1,0 +1,12 @@
+# Blog Database
+
+This file is intended for storing or configuring the blog database connection and schema.
+
+## Example (MySQL)
+
+host=localhost
+user=root
+password=
+database=blog
+
+# Add additional configuration or schema details as needed.

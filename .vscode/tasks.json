@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "echo blog structure",
+      "type": "shell",
+      "command": "echo Blog structure is ready!",
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}
