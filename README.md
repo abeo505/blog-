@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Blog Project Structure
 
 This project contains the following main folders:
@@ -14,3 +15,7 @@ Add your blog content to the `posts` folder, images to `images`, and manage user
 ---
 
 Feel free to expand this structure as your blog grows.
+=======
+# blog-
+blog site 
+>>>>>>> c9fbfc70bd4a82841ca23c5990d80c7402e22335
